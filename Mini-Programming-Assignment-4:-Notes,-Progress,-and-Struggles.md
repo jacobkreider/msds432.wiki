@@ -34,5 +34,7 @@ This ended up working much better:
     peopleDF = pd.DataFrame.from_dict(people, orient = 'index')
     peopleDF.columns = ['First Name', 'Last Name', 'State']
 
+### Commit Notes
 
+Finished up through the data frame creation. Need to comment it out before I jump to next section
 
