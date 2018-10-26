@@ -8,6 +8,8 @@ I found a helpful GitHub link that just provided the code for setting up an arra
 
 ## Second Commit
 
+### Progress Notes
+
 One of the things I came across working on the second commit was the following instruction:
 
 "#Create a 'person' data structure (use arrays or lists or dictionary) that has first name, 
@@ -25,4 +27,12 @@ This didn't really work. The sets and lists ended up staying as their own object
 Next, I tried to create a dict using the zip function:
 
     dict(zip(firstNames,zip(lastNames,states)))
+
+This ended up working much better:
+
+    people = dict(zip(persons,zip(firstNames, lastNames,states)))
+    peopleDF = pd.DataFrame.from_dict(people, orient = 'index')
+    peopleDF.columns = ['First Name', 'Last Name', 'State']
+
+
 
