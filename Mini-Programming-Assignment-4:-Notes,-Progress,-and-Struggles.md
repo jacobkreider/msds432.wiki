@@ -15,9 +15,10 @@ One of the things I came across working on the second commit was the following i
 
 I used my two sets and one list from earlier in my code to try the following:
 
-people = np.array([["FirstName", "LastName", "State"],
-                 [firstNames, lastNames, states]])
-peopleDF = pd.DataFrame(people)
+    people = np.array([["FirstName", "LastName", "State"],
+                     [firstNames, lastNames, states]])
+
+    peopleDF = pd.DataFrame(people)
 
 This didn't really work. The sets and lists ended up staying as their own objects in the pandas dataframe, so I was left with three columns but only a single row.
 
