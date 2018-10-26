@@ -24,5 +24,5 @@ This didn't really work. The sets and lists ended up staying as their own object
 
 Next, I tried to create a dict using the zip function:
 
-dict(zip(firstNames,zip(lastNames,states)))
+    dict(zip(firstNames,zip(lastNames,states)))
 
