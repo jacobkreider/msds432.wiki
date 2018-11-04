@@ -33,7 +33,7 @@ So, this worked much more efficiently:
     stop =time.clock()
     dictTime = (stop - start)/1000
 
-Still not sure if that's the **best** way of doing things, but it got me consistent runtimes, quicker than simple or binary search.
+Still not sure if that's the *best* way of doing things, but it got me consistent runtimes, quicker than simple or binary search.
 
 ## Good-to-know code
 
