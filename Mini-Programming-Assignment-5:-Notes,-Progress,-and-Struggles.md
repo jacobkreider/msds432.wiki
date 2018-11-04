@@ -4,7 +4,7 @@ Not much of a commit history here-- I only submitted it once, to a separate (now
 
 ## Some struggles
 
-###Efficiency
+### Efficiency
 
 I was having trouble getting the dict search to run efficiently. It kept coming in slower than Binary search, and sometimes even slower than linear search.
 
