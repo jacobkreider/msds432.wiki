@@ -35,6 +35,8 @@ So, this worked much more efficiently:
 
 Still not sure if that's the *best* way of doing things, but it got me consistent runtimes, quicker than simple or binary search.
 
+Also, as a general note, I found that printing results led to a wide variety in in runtimes. I'm not sure why, but once I removed the 'print()' statement from my times searches, everything was much more consistent.
+
 ## Good-to-know code
 
 ### Verifying Uniqueness
